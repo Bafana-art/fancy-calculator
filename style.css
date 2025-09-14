@@ -1,0 +1,93 @@
+/* General body styling with gradient background */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+/* Calculator container styling */
+.calculator {
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    width: 320px;
+}
+
+/* Display input styling */
+.display input {
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 15px;
+    border: none;
+    margin-bottom: 15px;
+    background: #2c2c2c;
+    color: #fff;
+}
+
+/* Button grid layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 15px;
+    justify-content: center;
+}
+
+/* General button styling */
+button {
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #fff;
+    background: #333;
+    box-shadow: 0 5px #111;
+}
+
+/* Hover effect for buttons */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px #111;
+}
+
+/* Pressed effect */
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 3px #111;
+}
+
+/* Operator buttons styling */
+.btn-op {
+    background: #ff9500;
+    color: #fff;
+    box-shadow: 0 5px #cc7a00;
+}
+
+/* Equals button styling */
+.btn-eq {
+    background: #34c759;
+    color: #fff;
+    box-shadow: 0 5px #28a745;
+    grid-row: span 2; /* Spans 2 rows to make it bigger */
+}
+
+/* Clear button styling */
+.btn-ac {
+    background: #ff3b30;
+    color: #fff;
+    box-shadow: 0 5px #cc2a24;
+}
+
+/* Zero button spans 2 columns */
+.btn-zero {
+    grid-column: span 2;
+}
